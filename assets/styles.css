@@ -160,10 +160,17 @@ html{scroll-padding-top:95px}
 [hidden]{display:none!important}
 
 /* Balanced evidence across the portfolio */
-.proofbar.balanced{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:12px}.proofbar.balanced .proof{padding:16px 18px;border:0;border-left:1px solid var(--line);grid-column:auto}.proofbar.balanced .proof:nth-child(3n+1){border-left:0;padding-left:0}.proofbar.balanced .proof:nth-child(n+4){border-top:1px solid var(--line)}.portfolio-note{color:var(--muted);font-size:.9rem;margin:0 0 22px}.legacy-anchor{display:block;scroll-margin-top:90px}.cap-block p{margin-top:0}.proofbar.balanced .proof strong{overflow-wrap:anywhere}
-@media(max-width:600px){.proofbar.balanced{grid-template-columns:repeat(2,minmax(0,1fr))}.proofbar.balanced .proof:nth-child(n){border:0;padding:12px 8px 12px 0}.proofbar.balanced .proof:nth-child(even){border-left:1px solid var(--line)!important;padding-left:12px}.proofbar.balanced .proof:nth-child(n+3){border-top:1px solid var(--line)}}
+ .portfolio-note{color:var(--muted);font-size:.9rem;margin:0 0 22px}.legacy-anchor{display:block;scroll-margin-top:90px}.cap-block p{margin-top:0}
+/* Homepage evidence: six equal columns on desktop, balanced rows on smaller screens. */
+.proofbar.balanced{grid-template-columns:repeat(6,minmax(0,1fr));margin:0 0 24px}
+.proofbar.balanced .proof:nth-child(n){min-width:0;padding:14px 12px;border:0!important;grid-column:auto}
+.proofbar.balanced .proof:nth-child(n+2){border-left:1px solid var(--line)!important}
+.proofbar.balanced .proof strong{font-size:clamp(1.25rem,2.1vw,1.6rem);white-space:nowrap;line-height:1.2}
+.proofbar.balanced .proof span{font-size:.79rem;line-height:1.4;margin-top:7px;overflow-wrap:anywhere}
+@media(max-width:900px){.proofbar.balanced{grid-template-columns:repeat(3,minmax(0,1fr))}.proofbar.balanced .proof:nth-child(3n+1){border-left:0!important}.proofbar.balanced .proof:nth-child(n+4){border-top:1px solid var(--line)!important}}
+@media(max-width:600px){.proofbar.balanced{grid-template-columns:repeat(2,minmax(0,1fr))}.proofbar.balanced .proof:nth-child(n){border:0!important;padding:12px 10px}.proofbar.balanced .proof:nth-child(even){border-left:1px solid var(--line)!important}.proofbar.balanced .proof:nth-child(n+3){border-top:1px solid var(--line)!important}}
 
-/* v8: evidence matrix, with a stacked mobile equivalent */
+/* Evidence matrix: one semantic table across all viewport sizes. */
 .strength-matrix{border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);padding:24px;margin:26px 0;scroll-margin-top:95px}
 .strength-matrix h3{font-size:clamp(1.3rem,2.3vw,1.7rem);line-height:1.2}
 .matrix-intro,.matrix-note{font-size:.88rem;color:var(--muted);margin:8px 0 16px;max-width:76ch}
@@ -176,12 +183,11 @@ html{scroll-padding-top:95px}
 .matrix-table tbody tr:last-child>*{border-bottom:0}
 .matrix-check{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:var(--green);font-weight:750;font-size:1.25rem;border-radius:8px}
 .matrix-check:hover,.matrix-check:focus-visible{background:var(--green2)}
-.matrix-dash{color:#777b82}.matrix-mobile{display:none}
-.matrix-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.matrix-scroll{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
+.matrix-table{min-width:620px}
+.matrix-scroll-hint{display:none;font-size:.8rem;color:var(--muted);margin:0 0 8px}
 @media(max-width:760px){
- .strength-matrix{padding:18px;margin:20px 0}.matrix-desktop{display:none}.matrix-mobile{display:block}
- .matrix-mobile-row{padding:12px 0;border-bottom:1px solid var(--line)}.matrix-mobile-row:last-child{border-bottom:0}
- .matrix-mobile-row h4{font-size:.95rem;line-height:1.4;margin:0 0 6px;font-weight:700}
- .matrix-mobile-row ul{display:flex;flex-wrap:wrap;gap:4px 10px;padding:0;margin:0;list-style:none}
- .matrix-mobile-row a{display:inline-flex;align-items:center;min-height:44px;font-size:.85rem;color:var(--blue);text-decoration:underline;text-underline-offset:3px;gap:4px}
+ .strength-matrix{padding:16px;margin:20px 0}
+ .matrix-scroll-hint{display:block}
+ .matrix-table th,.matrix-table td{padding:8px 5px}
 }
