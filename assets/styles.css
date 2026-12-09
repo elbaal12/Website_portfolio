@@ -191,3 +191,18 @@ html{scroll-padding-top:95px}
  .matrix-scroll-hint{display:block}
  .matrix-table th,.matrix-table td{padding:8px 5px}
 }
+
+/* v14: expanded project navigation */
+.nav-links{gap:18px}
+.nav-links>a,.nav-dropdown summary{white-space:nowrap}
+.dropdown-links{min-width:300px}
+.dropdown-links a{white-space:normal;overflow-wrap:anywhere}
+.dropdown-links a:first-child{font-weight:650;border-bottom:1px solid var(--line);border-radius:7px 7px 0 0;margin-bottom:4px}
+@media(max-width:1000px){
+  .menu-btn{display:block}
+  .nav-links{display:none;position:absolute;left:20px;right:20px;top:62px;max-height:calc(100dvh - 80px);overflow:auto;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:2px}
+  .nav-links.open{display:flex}
+  .nav-links>a,.nav-dropdown summary{padding:10px 8px}
+  .dropdown-links{position:static;min-width:0;border:0;box-shadow:none;padding:0 0 0 10px;background:transparent}
+  .dropdown-links a{min-height:44px}
+}

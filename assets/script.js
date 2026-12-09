@@ -22,7 +22,7 @@ if(menu && links){
     if(dropdown?.open){ closeDropdown(); dropdown.querySelector('summary').focus(); }
     else if(links.classList.contains('open')){ setMenu(false); menu.focus(); }
   });
-  window.matchMedia('(max-width: 900px)').addEventListener('change', () => setMenu(false));
+  window.matchMedia('(max-width: 1000px)').addEventListener('change', () => setMenu(false));
 }
 document.querySelectorAll('.filter-btn').forEach(btn => btn.addEventListener('click', () => {
   document.querySelectorAll('.filter-btn').forEach(b => {b.classList.toggle('active', b === btn); b.setAttribute('aria-pressed', String(b === btn));});
