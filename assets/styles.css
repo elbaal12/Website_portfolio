@@ -254,11 +254,3 @@ body{color:var(--ink)}
 .eaa-case-logo{width:80px;height:80px;object-fit:contain;float:right;margin:0 0 12px 20px}.case-content #eaa{display:flow-root}
 .lht-evidence{margin:24px 0 0}.lht-gallery{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);gap:14px;margin:14px 0}.lht-gallery figure{margin:0;border:1px solid var(--line);background:var(--paper);border-radius:10px;min-width:0;overflow:hidden;display:flex;flex-direction:column}.lht-gallery figure a{display:flex;align-items:center;justify-content:center;height:230px;padding:10px;background:#eeede8}.lht-gallery img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}.lht-gallery figcaption{padding:12px;font-size:.83rem;line-height:1.5;color:var(--muted)}.figure.lht-tradeoff img{max-width:100%;width:auto;height:auto;display:block;margin:auto}
 @media(max-width:600px){.swot-grid,.lht-gallery{grid-template-columns:1fr}.strategy-response dl>div{gap:8px;grid-template-columns:1fr}.lht-gallery figure a{height:auto;min-height:0}.lht-gallery img{max-height:281px}.yan-logo{width:min(100%,240px)}}
-
-/* Featured cross-project AI case */
-.grid-3 > .featured-ai,.work-grid > .featured-ai{grid-column:1/-1;min-height:0;border-top:3px solid var(--green)!important;}
-.featured-ai h3{font-size:clamp(1.4rem,2.5vw,2rem);}
-.featured-ai p{max-width:74ch;}
-.featured-ai .metric,.featured-ai > strong{margin-top:16px;}
-/* Keep long R² baseline metric readable on narrow screens. */
-.proofbar.balanced .proof strong{white-space:normal;}
