@@ -280,3 +280,22 @@ body{color:var(--ink)}
 /* v26: combined ITA / RWTH institutional logo */
 .case-org-logo.ita-rwth{width:min(400px,100%);height:auto;object-fit:contain}
 @media(max-width:900px){.case-org-logo.ita-rwth{width:min(340px,100%)}}
+
+/* v34: research leadership visuals, responsive and text-first */
+.research-visual{margin:20px 0 24px;padding:clamp(14px,2.5vw,24px);border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);color:var(--ink)}
+.research-visual figcaption{font-size:.8rem;color:var(--muted);line-height:1.5;margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+.rd-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;align-items:stretch}
+.rd-flow.rd-optimization{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rd-step,.rd-node,.rd-hub{border:1px solid var(--line);border-radius:9px;padding:12px;background:#edf2ef;min-width:0;line-height:1.4}
+.rd-step{position:relative;display:flex;flex-direction:column;gap:6px}
+.rd-step small{font-size:.72rem;font-weight:700;color:var(--green)}
+.rd-step strong,.rd-hub strong,.rd-autonomy-stages strong{font-size:.95rem;display:block;color:var(--navy)}
+.rd-step span,.rd-hub span,.rd-autonomy-stages span{font-size:.82rem;color:var(--muted);display:block}
+.rd-step:not(:last-child)::after{content:'→';position:absolute;right:-20px;top:50%;transform:translateY(-50%);font-size:18px;color:var(--green)}
+.rd-return{margin:13px 0 0;padding:10px 12px;border:1px dashed #91a99d;border-radius:8px;text-align:center;color:var(--green);font-size:.85rem;font-weight:600;line-height:1.4}
+.rd-return span{font-size:1.1rem;margin-right:5px}
+.rd-map{text-align:center}.rd-hub{max-width:440px;margin:auto;background:#e0ebe5;padding:14px}.rd-hub span{margin-top:4px}.rd-down{font-size:22px;color:var(--green);line-height:1.5}.rd-branches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.rd-branch{border:1px solid var(--line);border-radius:9px;padding:12px;min-width:0;background:#f6f4ef}.case-content .rd-branch h3{font-size:.93rem;margin:0 0 10px;color:var(--green)}.rd-node{font-size:.83rem;background:var(--paper);margin:6px 0 0;padding:9px}.rd-outcome{background:#e0ebe5}
+.autonomy-visual svg{display:block;width:100%;max-width:530px;height:auto;margin:0 auto 10px}.rd-autonomy-stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.rd-autonomy-stages>div{border-top:2px solid var(--line);padding-top:10px}.rd-autonomy-stages span{margin-top:5px}
+.rd-insight{border-left:3px solid var(--green);padding:12px 16px;margin:22px 0;background:#e8eeea;border-radius:0 9px 9px 0}.case-content .rd-insight h3{margin:0 0 10px}.rd-insight p:last-child{margin-bottom:0}
+@media(max-width:850px){.rd-flow{grid-template-columns:1fr;gap:20px}.rd-flow.rd-optimization{grid-template-columns:1fr}.rd-step:not(:last-child)::after{content:'↓';top:auto;bottom:-23px;right:50%;transform:translateX(50%)}.rd-branches{grid-template-columns:1fr}.rd-branch h3{text-align:left}.rd-node{text-align:left}}
+@media(max-width:480px){.rd-autonomy-stages{grid-template-columns:1fr;gap:10px}.research-visual{padding:14px}.rd-hub{padding:12px}.rd-insight{padding:12px}}
