@@ -302,3 +302,7 @@ body{color:var(--ink)}
 
 /* v37: topic-first portfolio and expandable methods */
 .project-card h3,.work-card h3{margin:0 0 8px}.project-card .eyebrow,.work-card .kicker{margin:0 0 12px}.project-ai-link a,.case-content .method-detail summary{color:var(--blue);text-decoration:underline;text-underline-offset:3px}.expertise-heading{margin:0 0 22px}.expertise-grid + .expertise-heading{margin-top:48px}.method-detail{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:18px 0;max-width:100%;background:rgba(255,255,255,.3)}.method-detail summary{cursor:pointer;font-weight:650;line-height:1.5;padding:4px 0}.method-detail[open] summary{margin-bottom:14px}.method-detail .figure{max-width:100%}.method-detail .flow-list{margin-top:12px}.footer-links a[aria-current="page"]{text-decoration:underline}
+
+/* v38: compact, consistent brand and evidence presentation */
+@media(max-width:600px){.brand span{display:inline}.brand{font-size:.88rem}.nav-inner{gap:12px}}
+.case-content .method-detail{overflow-wrap:break-word}.case-content .method-detail > .yan-swot{margin-top:14px}
