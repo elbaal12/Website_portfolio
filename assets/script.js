@@ -29,3 +29,10 @@ document.querySelectorAll('.filter-btn').forEach(btn => btn.addEventListener('cl
   const f = btn.dataset.filter;
   document.querySelectorAll('.work-card').forEach(card => {card.hidden = !(f === 'all' || (card.dataset.tags || '').split(' ').includes(f));});
 }));
+
+// Open the relevant project category when following homepage links.
+const requestedFocus = new URLSearchParams(location.search).get('focus');
+if(requestedFocus){const btn=Array.from(document.querySelectorAll('.filter-btn')).find(b=>b.dataset.filter===requestedFocus);if(btn)btn.click();}
+// A direct link to technical material should reveal any collapsed ancestor.
+function revealAnchor(){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}if(!id)return;const target=document.getElementById(id);if(!target)return;let opened=false;for(let el=target.parentElement;el;el=el.parentElement){if(el.tagName==='DETAILS'&&!el.open){el.open=true;opened=true;}}if(opened)requestAnimationFrame(()=>target.scrollIntoView());}
+window.addEventListener('hashchange',revealAnchor);revealAnchor();
