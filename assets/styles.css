@@ -306,3 +306,16 @@ body{color:var(--ink)}
 /* v38: compact, consistent brand and evidence presentation */
 @media(max-width:600px){.brand span{display:inline}.brand{font-size:.88rem}.nav-inner{gap:12px}}
 .case-content .method-detail{overflow-wrap:break-word}.case-content .method-detail > .yan-swot{margin-top:14px}
+
+/* v41: approved link styling, project logo and analysis table headers. */
+.case-content #related-projects a,.kebbe-website a{color:var(--blue);font-weight:650;line-height:1.5;text-decoration:underline;text-underline-offset:3px}
+.case-content #related-projects a:hover,.kebbe-website a:hover{color:var(--ink)}
+.kebbe-website{margin-top:18px;overflow-wrap:anywhere}
+.case-org-logo.kebbe{width:min(260px,72vw);height:auto}
+#matsuri{scroll-margin-top:90px}
+.strategy-response table{width:100%;table-layout:fixed;border-collapse:collapse;margin:12px 0 0;font-size:.9rem;line-height:1.5}
+.strategy-response th,.strategy-response td{text-align:left;vertical-align:top;border-top:1px solid var(--line);padding:11px 8px 11px 0;overflow-wrap:break-word}
+.strategy-response th{color:var(--ink);font-weight:650;background:var(--paper)}
+.strategy-response th:first-child,.strategy-response td:first-child{width:46%;padding-right:16px}
+.strategy-response td:first-child{color:var(--muted)}
+.strategy-response td:last-child{font-weight:600}
