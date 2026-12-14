@@ -215,8 +215,8 @@ body{color:var(--ink)}
 .nav{background:rgba(246,244,239,.96)}
 .brand{letter-spacing:-.025em}
 .kicker{color:var(--green);letter-spacing:.12em}
-/* Large titles use a restrained editorial serif; functional headings remain sans-serif. */
-.hero h1,.page-hero h1,.case-hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.045em;line-height:1.08;text-wrap:initial}
+/* Main titles use the same sans-serif family as the rest of the site. */
+.hero h1,.page-hero h1,.case-hero h1{font-family:inherit;font-weight:650;letter-spacing:-.035em;line-height:1.08;text-wrap:initial}
 .hero{padding:64px 0 24px}
 .hero-grid.portrait-hero{grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(28px,5vw,72px);align-items:center}
 .portrait-hero h1{font-size:clamp(3rem,5.35vw,4.9rem);max-width:760px;margin-top:15px}
@@ -319,3 +319,10 @@ body{color:var(--ink)}
 .strategy-response th:first-child,.strategy-response td:first-child{width:46%;padding-right:16px}
 .strategy-response td:first-child{color:var(--muted)}
 .strategy-response td:last-child{font-weight:600}
+
+/* v42: expertise navigation hierarchy and About education/layout. */
+.expertise-jump-heading{display:inline-block;font-size:1.15rem;font-weight:700;color:var(--blue);line-height:1.4}
+.expertise-jump-heading:hover{text-decoration:underline;text-underline-offset:3px}
+.education-country{font-weight:400;color:var(--muted)}
+.section-head.beyond-heading{grid-template-columns:1fr}
+.beyond-heading p{margin-top:10px}
